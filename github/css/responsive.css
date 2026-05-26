@@ -1,0 +1,266 @@
+/* ================= RESPONSIVE DESIGN ================= */
+
+@media (max-width: 1200px){
+
+    .home-container,
+    .about-container,
+    .skills-container,
+    .contact-container{
+        gap:40px;
+    }
+
+    .home-image img{
+        width:400px;
+    }
+
+    .circle{
+        width:380px;
+        height:380px;
+    }
+
+}
+
+
+/* ================= TABLET ================= */
+
+@media (max-width: 992px){
+
+    .section{
+        padding:20px 35px;
+    }
+
+    header{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    nav{
+        gap:25px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .home-container,
+    .about-container,
+    .skills-container,
+    .contact-container{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .home-text,
+    .home-image,
+    .about-left,
+    .about-right,
+    .technical,
+    .professional,
+    .contact-left,
+    .contact-right{
+        width:100%;
+    }
+
+    .home-text{
+        text-align:center;
+    }
+
+    .btn-group,
+    .social-icons{
+        justify-content:center;
+    }
+
+    .home-image{
+        margin-top:30px;
+    }
+
+    .about-right{
+        display:flex;
+        justify-content:center;
+    }
+
+    .about-boxes{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .home-text h1{
+        font-size:48px;
+    }
+
+    .about-left h1,
+    .skills-title h1,
+    .contact-left h1{
+        font-size:42px;
+    }
+
+    .home-image img{
+        width:330px;
+    }
+
+    .circle{
+        width:320px;
+        height:320px;
+    }
+
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 768px){
+
+    .section{
+        padding:20px;
+    }
+
+    header{
+        margin-bottom:35px;
+    }
+
+    nav{
+        gap:18px;
+    }
+
+    nav a{
+        font-size:13px;
+    }
+
+    .cv-btn{
+        padding:10px 18px;
+        font-size:13px;
+    }
+
+    .home-text h4{
+        font-size:18px;
+    }
+
+    .home-text h1{
+        font-size:38px;
+    }
+
+    .home-text h3{
+        font-size:18px;
+    }
+
+    .home-text p{
+        font-size:14px;
+    }
+
+    .btn-group{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .hire-btn,
+    .contact-btn,
+    .send-btn{
+        width:100%;
+        max-width:260px;
+    }
+
+    .home-image img{
+        width:270px;
+    }
+
+    .circle{
+        width:260px;
+        height:260px;
+    }
+
+    .about-left h1,
+    .skills-title h1,
+    .contact-left h1{
+        font-size:34px;
+    }
+
+    .about-boxes{
+        grid-template-columns:1fr;
+    }
+
+    .about-box{
+        padding:25px 15px;
+    }
+
+    .about-right img{
+        width:100%;
+        max-width:300px;
+    }
+
+    .technical h2,
+    .professional h2{
+        font-size:22px;
+    }
+
+    .skills-bottom{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .contact-container{
+        gap:30px;
+    }
+
+    .input-row{
+        flex-direction:column;
+    }
+
+    .contact-right{
+        padding:20px;
+    }
+
+    .contact-right input,
+    .contact-right textarea{
+        font-size:13px;
+    }
+
+    footer{
+        font-size:13px;
+        line-height:1.7;
+    }
+
+}
+
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 480px){
+
+    .logo{
+        font-size:26px;
+    }
+
+    nav{
+        gap:14px;
+    }
+
+    nav a{
+        font-size:12px;
+    }
+
+    .home-text h1{
+        font-size:32px;
+    }
+
+    .home-text h3{
+        font-size:16px;
+    }
+
+    .home-image img{
+        width:230px;
+    }
+
+    .circle{
+        width:220px;
+        height:220px;
+    }
+
+    .about-left h1,
+    .skills-title h1,
+    .contact-left h1{
+        font-size:28px;
+    }
+
+    .social-icons a{
+        width:42px;
+        height:42px;
+    }
+
+}
